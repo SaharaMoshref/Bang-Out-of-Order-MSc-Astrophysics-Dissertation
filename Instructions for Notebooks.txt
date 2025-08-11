@@ -1,0 +1,32 @@
+To run the files, please follow the below. 
+
+
+
+
+START:
+1. Creating master bias and flats
+Use the "Creating Master Bias and Flat" notebook to create the master frames. This will be used in the proceeding notebook for data reduction and processing. Pay attention to file paths.
+
+2. Data processing
+All raw images must have WCS fitted for the pipelines to work. Please use the API file or go to nova.astrometry.net to add the coordinate system manually. 
+
+Then simply run the "START FR - R Band" file. Note: the name suggests that it is only compatible for R band but this is not the case - just pay attention within the code to adjust for the required filter. 
+
+Also pay attention to the input/output directories throughout the notebook (especially when loading the master bias/flat files).
+
+This notebook should provide sufficient 
+
+Once run, you can go to the "Combined LCO and START Data" file to compare the results against LCO data. 
+
+
+
+LCO:
+
+For complete analysis, open and run "LCO FR - R Band". Similarly for START, pay close attention that the correct band is being filtered - this file can work in all BVRI filters. 
+
+Also pay attention to the input/output directories throughout the notebook. This file only needs to be run once to have access to all processed data in every filter. This saves having to run the file in each filter. 
+
+To conduct shorter/more concise testing, use either "LCO B band" file or "LCO V band and Literature". These call on the output of tcrb_all_results_LCO  which is produced in the aforementioned step.
+
+
+
